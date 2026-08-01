@@ -1,0 +1,71 @@
+{
+  "series": "Computational Methods in Automation",
+  "phase": 10,
+  "topic": "Multi-criteria decision analysis and integrated optimization",
+  "ahp": {
+    "weights": [
+      0.2430091361224911,
+      0.15882782860904815,
+      0.14990722196448183,
+      0.19737655335893006,
+      0.15094111196872756,
+      0.09993814797632122
+    ],
+    "consistency_ratio": 0.00013603954916857082,
+    "consistent": true
+  },
+  "baseline_winners": {
+    "weighted_sum": "Modular Flexible Cell",
+    "topsis": "Low-Energy Cell",
+    "robust_rank_acceptability": "Modular Flexible Cell"
+  },
+  "pareto_design_count": 69,
+  "feasible_design_count": 81,
+  "integrated_choice": {
+    "alternative": "D387",
+    "design_index": 387,
+    "method_votes": 3,
+    "winning_probability": 0.384,
+    "expected_rank": 2.8408571428571427,
+    "weighted_sum": 0.5344527830248034,
+    "topsis": 0.506246198326819,
+    "vikor": 0.1469423246078405,
+    "promethee": 0.13003644292461058,
+    "selected_integrated": true,
+    "throughput": 573.2244931310975,
+    "energy": 3.1475254174249394,
+    "capital_cost": 132.82421056396157,
+    "safety": 9.879413516142549,
+    "accuracy": 8.031488043628277,
+    "maintainability": 7.626224345787128,
+    "speed": 1.0897669792033677,
+    "acceleration": 2.4129075187922426,
+    "sensor_rate": 113.03704298373478,
+    "redundancy": 1.0,
+    "safety_margin": 0.37905389026270203,
+    "payload": 1.6190260915041668
+  },
+  "important_notes": [
+    "Multi-criteria decision analysis separates consequences from preferences instead of hiding all tradeoffs in one unexamined score.",
+    "Benefit and cost criteria must be oriented consistently before aggregation.",
+    "Normalization changes scale and can change rankings, so the selected rule must be justified.",
+    "Preference weights represent tradeoff importance, not the raw physical magnitude of a criterion.",
+    "AHP derives weights from reciprocal pairwise comparisons and reports a consistency ratio.",
+    "Entropy weights describe data dispersion and are not a substitute for stakeholder preferences.",
+    "Marginal value functions model the consequence of performance changes and can represent diminishing or increasing value.",
+    "Substitution coefficients express local compensation rates between criteria under an additive model.",
+    "Additive aggregation assumes preferential independence and allows compensation among criteria.",
+    "TOPSIS rewards closeness to an ideal and distance from an anti-ideal reference point.",
+    "VIKOR balances group utility and worst-criterion regret.",
+    "PROMETHEE uses pairwise preference flows, while ELECTRE-style outranking can preserve incomparability and veto effects.",
+    "Reference profiles classify alternatives relative to aspiration or performance categories.",
+    "Pareto dominance removes alternatives that are no better in any criterion and worse in at least one.",
+    "Weighted-sum optimization can miss non-supported Pareto points in nonconvex objective spaces.",
+    "The epsilon-constraint method optimizes one objective while imposing explicit limits on others.",
+    "Weight sensitivity reveals thresholds at which the preferred alternative changes.",
+    "Rank acceptability estimates how often each alternative obtains each rank under uncertain weights.",
+    "Rank reversal checks whether removing an alternative changes the relative order of the remaining alternatives.",
+    "A defensible automation decision reports assumptions, preference structure, method agreement, sensitivity, feasibility, and robust alternatives.",
+    "All alternatives, consequences, and automation designs in this repository are synthetic educational demonstrations."
+  ]
+}

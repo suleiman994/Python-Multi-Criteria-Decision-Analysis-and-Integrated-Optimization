@@ -1,0 +1,9 @@
+alternative,winning_probability,expected_rank,baseline_rank
+Balanced Servo Cell,0.0154,4.341,5
+High-Speed Delta Cell,0.007,6.777799999999999,7
+Collaborative Safe Cell,0.2434,2.7523999999999997,2
+Vision-Intensive Cell,0.1722,3.8555999999999995,4
+Low-Energy Cell,0.0198,5.3014,6
+Redundant Sensor Cell,0.154,2.8816,3
+High-Payload Cell,0.0,8.0,8
+Modular Flexible Cell,0.3882,2.0902,1

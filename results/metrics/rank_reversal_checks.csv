@@ -1,0 +1,9 @@
+removed_alternative,rank_reversal,full_without_removed,recomputed_ranking
+Balanced Servo Cell,False,7;2;5;3;4;1;6,7;2;5;3;4;1;6
+High-Speed Delta Cell,True,7;2;5;3;0;4;6,5;3;7;2;0;4;6
+Collaborative Safe Cell,False,7;5;3;0;4;1;6,7;5;3;0;4;1;6
+Vision-Intensive Cell,True,7;2;5;0;4;1;6,7;5;2;0;4;1;6
+Low-Energy Cell,True,7;2;5;3;0;1;6,7;2;5;0;3;1;6
+Redundant Sensor Cell,False,7;2;3;0;4;1;6,7;2;3;0;4;1;6
+High-Payload Cell,True,7;2;5;3;0;4;1,7;2;5;0;4;3;1
+Modular Flexible Cell,False,2;5;3;0;4;1;6,2;5;3;0;4;1;6

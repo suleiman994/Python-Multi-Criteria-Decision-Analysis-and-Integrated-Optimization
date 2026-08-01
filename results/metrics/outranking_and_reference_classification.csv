@@ -1,0 +1,9 @@
+alternative,net_outranking,category,additive_reference_score,outgoing_outranking,incoming_outranking
+Balanced Servo Cell,1,1,0.5122192564418018,1,0
+High-Speed Delta Cell,1,1,0.3592168022137901,1,0
+Collaborative Safe Cell,1,2,0.5479933192267549,1,0
+Vision-Intensive Cell,1,2,0.5235533372278796,1,0
+Low-Energy Cell,-2,1,0.4789992796328598,0,2
+Redundant Sensor Cell,1,2,0.5426566022801691,1,0
+High-Payload Cell,-5,0,0.15470944599974615,0,5
+Modular Flexible Cell,2,2,0.5582398086568562,2,0
